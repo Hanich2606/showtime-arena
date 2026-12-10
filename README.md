@@ -1,5 +1,7 @@
 # Showtime Arena — live competition game show
 
+**Live site:** https://hanich2606.github.io/showtime-arena/ (public display: add `#display` to the URL). Every push to `main` redeploys it automatically.
+
 React + TypeScript + Tailwind + Framer Motion. No backend: everything is stored in the browser (localStorage), so a refresh never loses progress.
 
 ## Run it
